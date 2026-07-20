@@ -15,7 +15,6 @@ public class JavaQuestionService implements QuestionService {
         this.questions = questions;
     }
 
-
     @Override
     public boolean equals(Object o) {
         if (o == null || getClass() != o.getClass()) return false;
