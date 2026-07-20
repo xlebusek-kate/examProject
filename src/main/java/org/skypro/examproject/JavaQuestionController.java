@@ -24,15 +24,13 @@ public class JavaQuestionController {
     }
 
     @DeleteMapping("/remove")
-    public void remove(@RequestParam String question, @RequestParam String answer){
-        javaQuestionService.removeInListOfQuestion(new Question(question,answer));
+    public void remove(@RequestParam String question, @RequestParam String answer) {
+        javaQuestionService.removeInListOfQuestion(new Question(question, answer));
     }
 
-    @GetMapping("")
-    public Collection<Question> getAllQuestions(){
+    @GetMapping()
+    public Collection<Question> getAllQuestions() {
         return javaQuestionService.getAll();
     }
-
-
 }
 
